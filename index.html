@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Gulabi Marigold — Treasures from across India</title>
+<meta name="description" content="Handblock-printed 100% cotton tote bags, handmade in India. Bringing Indian craftsmanship to the United Kingdom.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--maroon:#800018;--gold:#e08810;--gold-text:#9a5a00;--red:#b80008;--cream:#fdf1e5;--paper:#fffaf3;--card:#fff;--ink:#33141a;--muted:#7a5a60;--line:#ecd9c8;--soft:#fbeedd;--shadow:0 18px 44px rgba(128,0,24,.13)}
+@media (prefers-color-scheme:dark){:root{--paper:#1d0a0f;--card:#2a1017;--ink:#fdf1e5;--muted:#d8b8ae;--line:#4a2430;--soft:#34141e;--cream:#2a1017;--gold-text:#f0a83e;--maroon:#e88aa0;--shadow:0 18px 44px rgba(0,0,0,.45)}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;overflow-x:hidden;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+img{display:block;max-width:100%}
+button{font:inherit;cursor:pointer;background:none;border:none;color:inherit}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;line-height:1.08;font-weight:600}
+.wrap{max-width:1280px;margin:0 auto;padding:0 22px}
+.eyebrow{letter-spacing:.24em;text-transform:uppercase;font-size:11px;font-weight:600;color:var(--gold-text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:12px 26px;border-radius:999px;font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;transition:.25s;border:1.5px solid transparent}
+.btn-maroon{background:#800018;color:#fdf1e5}.btn-maroon:hover{background:#5c0011;transform:translateY(-2px)}
+.btn-gold{background:var(--gold);color:#33141a}.btn-gold:hover{filter:brightness(1.07);transform:translateY(-2px)}
+.btn-ghost{border-color:var(--maroon);color:var(--maroon)}.btn-ghost:hover{background:var(--soft)}
+.btn-wa{background:#1faa55;color:#fff}.btn-wa:hover{background:#178a44;transform:translateY(-2px)}
+.announce{background:#5c0011;color:#fdf1e5;text-align:center;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;padding:9px 14px}
+.announce b{color:#f5b04c}
+header{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;gap:16px;min-height:76px}
+.brand{display:flex;align-items:center;gap:12px;flex-shrink:0;text-align:left}
+.brand img{width:56px;height:56px;border-radius:50%;object-fit:cover;box-shadow:0 4px 14px rgba(128,0,24,.25)}
+.brand-name{font-family:'Cormorant Garamond',serif;font-size:27px;line-height:.95;font-weight:700;white-space:nowrap}
+.brand-name .g{color:#800018}.brand-name .m{color:var(--gold-text)}
+@media (prefers-color-scheme:dark){.brand-name .g{color:#f3c3cf}}
+.brand-tag{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+nav.main{display:flex;gap:2px;margin-left:auto}
+nav.main>div{position:relative}
+nav.main a,nav.main button.navlink{display:inline-flex;align-items:center;gap:5px;padding:12px 12px;font-size:13.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;min-height:44px}
+nav.main a:hover,nav.main button.navlink:hover{color:var(--gold-text)}
+.dropdown{position:absolute;top:100%;left:0;min-width:290px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:10px;opacity:0;visibility:hidden;transform:translateY(8px);transition:.22s}
+nav.main>div:hover .dropdown,nav.main>div:focus-within .dropdown{opacity:1;visibility:visible;transform:none}
+.dropdown button{display:flex;justify-content:space-between;width:100%;text-align:left;padding:10px 12px;border-radius:9px;font-size:14.5px;min-height:42px;align-items:center}
+.dropdown button:hover{background:var(--soft)}
+.dropdown small{color:var(--muted)}
+.hicons{display:flex;gap:2px}
+.icon-btn{position:relative;width:44px;height:44px;display:grid;place-items:center;border-radius:50%}
+.icon-btn:hover{background:var(--soft)}
+.icon-btn svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.count{position:absolute;top:2px;right:0;background:var(--red);color:#fff;font-size:10.5px;font-weight:600;min-width:18px;height:18px;border-radius:999px;display:grid;place-items:center;padding:0 4px}
+.count[hidden]{display:none}
+.count.bump{animation:bump .45s}@keyframes bump{40%{transform:scale(1.45)}}
+.burger{display:none}
+.view{display:none}.view.active{display:block;animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}}
+.hero{background:radial-gradient(900px 520px at 85% -10%,#f7d9ae 0,transparent 60%),var(--cream);overflow:hidden}
+@media (prefers-color-scheme:dark){.hero{background:radial-gradient(900px 520px at 85% -10%,#4a2430 0,transparent 60%),var(--cream)}}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding-top:58px;padding-bottom:66px}
+.hero h1{font-size:clamp(46px,6.2vw,84px);color:#5c0011}
+@media (prefers-color-scheme:dark){.hero h1{color:#fdf1e5}}
+.hero h1 em{color:var(--gold-text)}
+.hero p.lead{font-size:18px;color:var(--muted);max-width:520px;margin:20px 0 28px}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero-stats{display:flex;gap:34px;margin-top:38px;flex-wrap:wrap}
+.hero-stats div b{font-family:'Cormorant Garamond',serif;font-size:30px;display:block;color:#800018;line-height:1}
+@media (prefers-color-scheme:dark){.hero-stats div b{color:#f0a83e}}
+.hero-stats span{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.hero-art{position:relative;min-height:520px}
+.hero-art .main-img{position:absolute;right:6%;top:0;width:72%;aspect-ratio:4/5;object-fit:cover;border-radius:180px 180px 22px 22px;box-shadow:var(--shadow)}
+.hero-art .small-img{position:absolute;left:0;bottom:4%;width:46%;aspect-ratio:1;object-fit:cover;border-radius:20px;border:6px solid var(--paper);box-shadow:var(--shadow)}
+.hero-badge{position:absolute;right:0;bottom:16%;width:118px;height:118px;border-radius:50%;box-shadow:var(--shadow);animation:floaty 5s ease-in-out infinite}
+@keyframes floaty{50%{transform:translateY(-9px)}}
+.hero-chip{position:absolute;left:4%;top:6%;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:12.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;box-shadow:var(--shadow)}
+.marquee{background:#800018;color:#fdf1e5;overflow:hidden;padding:13px 0}
+.marquee-track{display:flex;gap:52px;width:max-content;animation:scroll 30s linear infinite;font-family:'Cormorant Garamond',serif;font-size:20px;font-style:italic;white-space:nowrap}
+@keyframes scroll{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.marquee-track,.hero-badge{animation:none}html{scroll-behavior:auto}}
+section.block{padding:72px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:34px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(34px,4.4vw,52px)}
+.sec-head h2 em{color:var(--gold-text)}
+.sec-head p{color:var(--muted);max-width:480px}
+.link-arrow{font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:13px;color:var(--maroon);display:inline-flex;align-items:center;min-height:44px;gap:6px}
+.link-arrow:hover{color:var(--gold-text)}
+.cat-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.cat-card{position:relative;border-radius:20px;overflow:hidden;text-align:left;aspect-ratio:3/4;padding:0}
+.cat-card img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.cat-card:hover img{transform:scale(1.07)}
+.cat-label{position:absolute;inset:auto 0 0 0;padding:44px 16px 15px;background:linear-gradient(transparent,rgba(51,10,18,.86));color:#fdf1e5}
+.cat-label b{font-family:'Cormorant Garamond',serif;font-size:22px;display:block;line-height:1.1}
+.cat-label span{font-size:12px;letter-spacing:.1em;text-transform:uppercase;opacity:.92}
+.more-collections{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:16px}
+.more-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;text-align:left;transition:.25s}
+.more-card:hover{border-color:var(--gold);transform:translateY(-3px)}
+.more-card b{font-family:'Cormorant Garamond',serif;font-size:22px;display:block}
+.more-card .price{color:var(--gold-text);font-weight:600}
+.more-card p{font-size:13.5px;color:var(--muted);margin:6px 0 10px}
+.more-card span.cta{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--maroon)}
+.p-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.p-card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:.3s;display:flex;flex-direction:column}
+.p-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.p-media{position:relative;aspect-ratio:1;overflow:hidden;cursor:pointer}
+.p-media img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.p-card:hover .p-media img{transform:scale(1.06)}
+.p-badge{position:absolute;left:12px;top:12px;background:rgba(92,0,17,.9);color:#fdf1e5;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:5px 11px;border-radius:999px}
+.wish-btn{position:absolute;right:10px;top:10px;width:40px;height:40px;border-radius:50%;background:rgba(255,250,243,.95);display:grid;place-items:center;box-shadow:0 4px 12px rgba(0,0,0,.15)}
+.wish-btn svg{width:19px;height:19px;stroke:#800018;fill:none;stroke-width:1.8}
+.wish-btn.on svg{fill:#b80008;stroke:#b80008}
+.p-body{padding:16px 17px 18px;display:flex;flex-direction:column;gap:4px;flex:1}
+.p-cat{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-text);font-weight:600}
+.p-name{font-family:'Cormorant Garamond',serif;font-size:21px;line-height:1.15;cursor:pointer;text-align:left}
+.p-name:hover{color:var(--maroon)}
+.p-row{display:flex;align-items:center;justify-content:space-between;margin-top:6px;gap:8px}
+.p-price{font-size:18px;font-weight:600}
+.avail{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:6px;white-space:nowrap}
+.avail i{width:8px;height:8px;border-radius:50%;background:#1faa55;display:inline-block}
+.add-btn{margin-top:12px;width:100%;min-height:44px;border-radius:999px;background:#800018;color:#fdf1e5;font-weight:600;letter-spacing:.07em;text-transform:uppercase;font-size:12.5px;transition:.25s}
+.add-btn:hover{background:#5c0011}.add-btn.added{background:#1faa55}
+.split{display:grid;grid-template-columns:1fr 1fr;border-radius:26px;overflow:hidden;background:#5c0011;color:#fdf1e5}
+.split img{width:100%;height:100%;object-fit:cover;min-height:420px}
+.split-copy{padding:52px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.split-copy h2{font-size:clamp(34px,4vw,50px)}.split-copy h2 em{color:#f5b04c}
+.split-copy p{color:#f3d9c9}
+.campaign{background:linear-gradient(120deg,#800018,#b80008 55%,#e08810);color:#fdf1e5;border-radius:26px;padding:54px;text-align:center}
+.campaign h2{font-size:clamp(34px,4.6vw,56px);max-width:760px;margin:10px auto 14px}
+.campaign p{max-width:620px;margin:0 auto 26px;color:#ffe9d2}
+.craft-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.craft{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 22px}
+.craft .num{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:34px;color:var(--gold-text)}
+.craft h3{font-size:23px;margin:8px 0 6px}.craft p{font-size:14.5px;color:var(--muted)}
+.story{display:grid;grid-template-columns:.9fr 1.1fr;gap:52px;align-items:center}
+.story .logo-big{width:min(420px,100%);margin:0 auto;border-radius:50%;box-shadow:var(--shadow)}
+.story h2{font-size:clamp(36px,4.6vw,56px);margin:10px 0 16px}.story h2 em{color:var(--gold-text)}
+.story p{color:var(--muted);margin-bottom:14px;font-size:16.5px}
+.tick-list{list-style:none;display:grid;gap:10px;margin:18px 0 26px}
+.tick-list li{display:flex;gap:11px}.tick-list li::before{content:"✿";color:var(--red)}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.testi{background:var(--soft);border-radius:20px;padding:28px}
+.sample-tag{display:inline-block;font-size:10.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;background:var(--gold);color:#33141a;padding:3px 10px;border-radius:999px;margin-bottom:14px}
+.testi p{font-family:'Cormorant Garamond',serif;font-size:21px;font-style:italic;line-height:1.35}
+.testi footer{margin-top:16px;font-size:13px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.gallery{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.gallery button{padding:0;border-radius:14px;overflow:hidden;aspect-ratio:1}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gallery button:hover img{transform:scale(1.08)}
+.newsletter{background:var(--cream);border:1px solid var(--line);border-radius:26px;padding:54px;text-align:center}
+.newsletter h2{font-size:clamp(32px,4.4vw,50px)}
+.newsletter p{color:var(--muted);max-width:520px;margin:12px auto 26px}
+.news-form{display:flex;gap:10px;max-width:520px;margin:0 auto}
+.news-form input{flex:1;min-height:52px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);padding:0 22px;font:inherit;color:var(--ink);min-width:0}
+.form-msg{margin-top:14px;font-size:14px;min-height:20px}
+.form-msg.ok{color:#178a44}.form-msg.err{color:var(--red)}
+footer.site{background:#3d000c;color:#f3d9c9}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:38px;padding-top:62px;padding-bottom:44px}
+footer.site h4{font-family:'Cormorant Garamond',serif;font-size:22px;color:#fdf1e5;margin-bottom:16px}
+.fbrand{display:flex;gap:14px;align-items:center;margin-bottom:16px}
+.fbrand img{width:64px;height:64px;border-radius:50%}
+footer.site ul{list-style:none;display:grid;gap:4px}
+footer.site ul button,footer.site ul a{text-align:left;padding:6px 0;min-height:36px;display:inline-flex;align-items:center;color:#f3d9c9;font-size:15px}
+footer.site ul button:hover,footer.site ul a:hover{color:#f5b04c}
+.foot-bottom{border-top:1px solid rgba(253,241,229,.18);padding:16px 0;display:flex;justify-content:space-between;gap:10px;font-size:12px;white-space:nowrap;overflow:hidden}
+</style>
+</head>
+<body>
+<style>
+/* shop */
+.shop-head{background:var(--cream);padding:52px 0 40px;border-bottom:1px solid var(--line)}
+.shop-head h1{font-size:clamp(40px,5.4vw,66px)}
+.shop-head h1 em{color:var(--gold-text)}
+.shop-head p{color:var(--muted);max-width:620px;margin-top:10px}
+.shop-layout{display:grid;grid-template-columns:250px 1fr;gap:36px;padding-top:40px;padding-bottom:76px;align-items:start}
+.filters{position:sticky;top:100px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+.filters h3{font-size:22px;margin-bottom:14px}
+.filters h4{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-text);margin:22px 0 10px}
+.filters h4:first-of-type{margin-top:0}
+.f-search{width:100%;min-height:46px;border:1.5px solid var(--line);border-radius:999px;padding:0 16px;font:inherit;background:var(--paper);color:var(--ink)}
+.cat-filter{display:grid;gap:2px}
+.cat-filter button{display:flex;justify-content:space-between;align-items:center;text-align:left;padding:9px 11px;border-radius:9px;min-height:40px;font-size:14.5px}
+.cat-filter button:hover{background:var(--soft)}
+.cat-filter button.on{background:#800018;color:#fdf1e5}
+.cat-filter small{opacity:.75}
+input[type=range]{width:100%;accent-color:#800018;min-height:36px}
+.price-label{display:flex;justify-content:space-between;font-size:13.5px;color:var(--muted)}
+.clear-btn{margin-top:20px;width:100%;min-height:42px;border:1.5px solid var(--line);border-radius:999px;font-weight:600;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase}
+.clear-btn:hover{border-color:var(--gold)}
+.shop-grid{grid-template-columns:repeat(3,1fr)}
+.shop-toolbar{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:22px;flex-wrap:wrap}
+.shop-toolbar .result-count{color:var(--muted)}
+.shop-toolbar select{min-height:46px;border:1.5px solid var(--line);border-radius:999px;padding:0 16px;font:inherit;background:var(--card);color:var(--ink)}
+.filter-toggle{display:none}
+.empty-state{text-align:center;padding:70px 20px;background:var(--card);border:1px dashed var(--line);border-radius:20px}
+.empty-state h3{font-size:30px;margin-bottom:8px}
+.empty-state p{color:var(--muted);margin-bottom:20px}
+/* product page */
+.crumbs{padding:24px 0 0;font-size:13px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap}
+.crumbs button{color:var(--maroon);font-weight:600;min-height:36px}
+.product-layout{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;padding-top:26px;padding-bottom:70px;align-items:start}
+.gallery-main{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:1;background:var(--soft)}
+.gallery-main img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gallery-main.zoom img{transform:scale(1.7)}
+.zoom-hint{position:absolute;right:14px;bottom:14px;background:rgba(51,10,18,.8);color:#fdf1e5;font-size:11.5px;padding:6px 13px;border-radius:999px;letter-spacing:.08em;text-transform:uppercase}
+.thumbs{display:flex;gap:12px;margin-top:14px}
+.thumbs button{width:84px;height:84px;border-radius:14px;overflow:hidden;padding:0;border:2.5px solid transparent;flex-shrink:0}
+.thumbs button.on{border-color:var(--gold)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.pd-info h1{font-size:clamp(36px,4.6vw,54px);margin:8px 0 10px}
+.pd-price{font-size:30px;font-weight:600}
+.pd-price span{font-size:14px;color:var(--muted);font-weight:400}
+.pd-desc{color:var(--muted);font-size:16.5px;margin:18px 0}
+.pd-label{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--gold-text);margin:24px 0 10px}
+.print-swatches{display:flex;gap:10px;flex-wrap:wrap}
+.print-swatches button{width:58px;height:58px;border-radius:12px;overflow:hidden;padding:0;border:2.5px solid transparent}
+.print-swatches button.on{border-color:#800018}
+.print-swatches img{width:100%;height:100%;object-fit:cover}
+.size-pills{display:flex;gap:9px;flex-wrap:wrap}
+.size-pills button{min-height:44px;padding:9px 17px;border:1.5px solid var(--line);border-radius:999px;font-weight:500;background:var(--card)}
+.size-pills button.on{background:#800018;color:#fdf1e5;border-color:#800018}
+.qty-row{display:flex;gap:12px;align-items:stretch;margin-top:28px;flex-wrap:wrap}
+.qty{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:999px;overflow:hidden;background:var(--card)}
+.qty button{width:46px;height:52px;font-size:20px}
+.qty span{min-width:34px;text-align:center;font-weight:600}
+.pd-actions{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.pd-actions .full{grid-column:1/-1}
+.info-box{background:var(--soft);border-radius:16px;padding:18px 20px;margin-top:26px;display:grid;gap:9px;font-size:14.5px}
+.info-box b{color:var(--maroon)}
+.spec-table{width:100%;border-collapse:collapse;margin-top:8px}
+.spec-table td{padding:11px 4px;border-bottom:1px solid var(--line);font-size:15px;vertical-align:top}
+.spec-table td:first-child{color:var(--muted);width:38%}
+.sticky-bar{display:none}.sticky-bar[hidden]{display:none!important}
+/* drawer / modal / toast */
+.scrim{position:fixed;inset:0;background:rgba(40,5,12,.55);z-index:80;opacity:0;visibility:hidden;transition:.3s}
+.scrim.on{opacity:1;visibility:visible}
+.drawer{position:fixed;top:0;right:0;height:100dvh;width:min(430px,92vw);background:var(--paper);z-index:90;transform:translateX(105%);transition:transform .38s cubic-bezier(.3,.8,.3,1);display:flex;flex-direction:column;box-shadow:var(--shadow)}
+.drawer.on{transform:none}
+.drawer-head{display:flex;justify-content:space-between;align-items:center;padding:20px 22px;border-bottom:1px solid var(--line)}
+.drawer-head h3{font-size:27px}
+.drawer-body{flex:1;overflow-y:auto;padding:18px 22px}
+.drawer-foot{border-top:1px solid var(--line);padding:20px 22px calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.cart-item{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.cart-item img{width:76px;height:76px;border-radius:12px;object-fit:cover}
+.cart-item h4{font-family:'Cormorant Garamond',serif;font-size:19px;line-height:1.15}
+.cart-item .meta{font-size:13px;color:var(--muted)}
+.cart-item .line{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+.mini-qty{display:flex;align-items:center;border:1px solid var(--line);border-radius:999px}
+.mini-qty button{width:34px;height:36px;font-size:16px}
+.mini-qty span{min-width:24px;text-align:center;font-weight:600;font-size:14px}
+.remove-btn{font-size:12.5px;color:var(--red);min-height:36px;text-decoration:underline}
+.summary-row{display:flex;justify-content:space-between;padding:5px 0;font-size:15px}
+.summary-row.total{font-size:19px;font-weight:600;border-top:1px solid var(--line);margin-top:8px;padding-top:12px}
+.demo-note{font-size:13px;color:var(--muted);background:var(--soft);border-radius:12px;padding:12px 14px;margin:14px 0}
+.modal{position:fixed;inset:0;z-index:95;display:grid;place-items:center;padding:18px;visibility:hidden}
+.modal.on{visibility:visible}
+.modal-card{background:var(--paper);border-radius:24px;max-width:520px;width:100%;max-height:88dvh;overflow-y:auto;padding:34px;position:relative;box-shadow:var(--shadow);opacity:0;transform:translateY(16px);transition:.3s}
+.modal.on .modal-card{opacity:1;transform:none}
+.modal-card h3{font-size:32px;margin-bottom:8px}
+.modal-card p{color:var(--muted)}
+.close-x{position:absolute;top:14px;right:14px;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-size:20px;background:var(--soft)}
+.search-results{display:grid;gap:6px;margin-top:18px;max-height:46dvh;overflow-y:auto}
+.search-results button{display:flex;gap:13px;align-items:center;text-align:left;padding:9px;border-radius:13px;min-height:56px}
+.search-results button:hover{background:var(--soft)}
+.search-results img{width:52px;height:52px;border-radius:10px;object-fit:cover}
+.search-results b{font-family:'Cormorant Garamond',serif;font-size:18px;display:block;line-height:1.1}
+.search-results span{font-size:13px;color:var(--muted)}
+.big-search{width:100%;min-height:56px;border:1.5px solid var(--line);border-radius:999px;padding:0 22px;font:inherit;font-size:17px;background:var(--card);color:var(--ink);margin-top:16px}
+.toast{position:fixed;left:50%;bottom:calc(26px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translate(-50%,90px);background:#3d000c;color:#fdf1e5;padding:14px 24px;border-radius:999px;z-index:120;font-size:14.5px;box-shadow:var(--shadow);transition:.4s;max-width:92vw;text-align:center;opacity:0;visibility:hidden;pointer-events:none}
+.toast.on{transform:translate(-50%,0);opacity:1;visibility:visible}
+.mobile-menu{position:fixed;top:0;left:0;height:100dvh;width:min(340px,88vw);background:var(--paper);z-index:90;transform:translateX(-105%);transition:transform .38s;display:flex;flex-direction:column;box-shadow:var(--shadow)}
+.mobile-menu.on{transform:none}
+.mobile-menu .mm-body{padding:18px 22px;overflow-y:auto;display:grid;gap:2px}
+.mobile-menu .mm-body>button,.mobile-menu .mm-body>a{text-align:left;padding:13px 6px;font-size:17px;font-weight:600;min-height:48px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.mobile-menu .mm-sub{display:grid;padding:4px 0 10px 14px}
+.mobile-menu .mm-sub button{text-align:left;padding:10px 6px;min-height:42px;color:var(--muted);font-size:15px}
+/* checkout */
+.checkout-layout{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;padding-top:44px;padding-bottom:80px;align-items:start}
+.form-card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px;margin-bottom:20px}
+.form-card h3{font-size:27px;margin-bottom:18px}
+.field-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.field{display:grid;gap:6px}
+.field.full{grid-column:1/-1}
+.field label{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--muted)}
+.field input,.field select,.field textarea{min-height:50px;border:1.5px solid var(--line);border-radius:13px;padding:0 15px;font:inherit;background:var(--paper);color:var(--ink);width:100%}
+.field textarea{padding:13px 15px;min-height:84px;resize:vertical}
+.field .err-msg{font-size:12.5px;color:var(--red);display:none}
+.field.invalid input{border-color:var(--red)}
+.field.invalid .err-msg{display:block}
+.pay-options{display:grid;gap:11px}
+.pay-option{display:flex;gap:13px;align-items:center;border:1.5px solid var(--line);border-radius:15px;padding:16px;cursor:pointer;min-height:60px}
+.pay-option.on{border-color:#800018;background:var(--soft)}
+.pay-option input{width:20px;height:20px;accent-color:#800018}
+.order-summary{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;position:sticky;top:100px}
+.order-summary h3{font-size:27px;margin-bottom:14px}
+.confirm-box{max-width:680px;margin:0 auto;text-align:center;padding:70px 0 90px}
+.confirm-ring{width:96px;height:96px;border-radius:50%;background:#e7f6ec;color:#178a44;display:grid;place-items:center;margin:0 auto 24px;font-size:42px}
+.confirm-box h1{font-size:clamp(38px,5vw,56px)}
+.confirm-box p{color:var(--muted);margin:14px auto;max-width:520px}
+.wish-empty{text-align:center;padding:60px 20px}
+@media(max-width:1080px){
+ .cat-grid,.more-collections{grid-template-columns:repeat(3,1fr)}
+ .p-grid{grid-template-columns:repeat(3,1fr)}
+ .craft-grid{grid-template-columns:repeat(2,1fr)}
+ .gallery{grid-template-columns:repeat(4,1fr)}
+ nav.main{display:none}.burger{display:grid}
+ .hicons{margin-left:auto}
+}
+@media(max-width:760px){
+ .wrap{padding:0 16px}
+ .hbar{gap:6px}.brand{gap:8px}.brand img{width:42px;height:42px}.brand-name{font-size:19px}.brand-tag{display:none}
+ .icon-btn{width:38px;height:38px}.account-btn{display:none}
+ .hero-grid{grid-template-columns:1fr;padding-top:40px;padding-bottom:48px;gap:30px}
+ .hero-art{min-height:400px}
+ .hero-badge{width:92px;height:92px}
+ section.block{padding:52px 0}
+ .cat-grid{grid-template-columns:repeat(2,1fr)}
+ .cat-card:last-child{grid-column:span 2;aspect-ratio:2/1}
+ .more-collections{grid-template-columns:1fr 1fr}
+ .p-grid,.shop-grid{grid-template-columns:1fr 1fr;gap:13px}
+ .p-body{padding:12px 13px 14px}.p-name{font-size:18px}
+ .split,.story,.product-layout,.checkout-layout{grid-template-columns:1fr}
+ .split img{min-height:280px}.split-copy{padding:34px 26px}
+ .campaign,.newsletter{padding:38px 24px}
+ .testi-grid{grid-template-columns:1fr}
+ .gallery{grid-template-columns:repeat(3,1fr)}
+ .news-form{flex-direction:column}
+ .foot-grid{grid-template-columns:1fr 1fr;padding-top:46px;padding-bottom:34px;gap:28px}
+ .foot-bottom{font-size:10.5px}
+ .shop-layout{grid-template-columns:1fr;padding-top:26px}
+ .filters{position:static;display:none}
+ .filters.open{display:block}
+ .filter-toggle{display:inline-flex}
+ .field-grid{grid-template-columns:1fr}
+ .order-summary{position:static}
+ .sticky-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;background:var(--paper);border-top:1px solid var(--line);padding:12px 16px calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));gap:12px;align-items:center;box-shadow:0 -8px 28px rgba(0,0,0,.12)}
+ .sticky-bar .sb-price{font-weight:600;font-size:19px;white-space:nowrap}
+ .sticky-bar .btn{flex:1}
+ body.has-sticky{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+}
+</style>
+<div class="announce">Handblock printed in India · <b>100% cotton</b> · Treasures from across India</div>
+<header>
+  <div class="wrap hbar">
+    <button class="icon-btn burger" id="burgerBtn" aria-label="Open menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <button class="brand" onclick="showView('home')" aria-label="Gulabi Marigold home">
+      <img src=__IMGS[0] alt="Gulabi Marigold logo">
+      <span><span class="brand-name"><span class="g">Gulabi</span> <span class="m">Marigold</span></span><br><span class="brand-tag">Treasures from across India</span></span>
+    </button>
+    <nav class="main" aria-label="Main">
+      <div><a href="#" onclick="showView('home');return false">Home</a></div>
+      <div>
+        <button class="navlink" onclick="goShop('all')">Shop <span aria-hidden="true">▾</span></button>
+        <div class="dropdown" id="shopDropdown"></div>
+      </div>
+      <div><a href="#" onclick="showView('home');setTimeout(()=>document.getElementById('collections').scrollIntoView({behavior:'smooth'}),60);return false">Collections</a></div>
+      <div><a href="#" onclick="showView('home');setTimeout(()=>document.getElementById('craft').scrollIntoView({behavior:'smooth'}),60);return false">Our Craft</a></div>
+      <div><a href="#" onclick="showView('home');setTimeout(()=>document.getElementById('story').scrollIntoView({behavior:'smooth'}),60);return false">Story</a></div>
+    </nav>
+    <div class="hicons">
+      <button class="icon-btn" onclick="openSearch()" aria-label="Search products"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button>
+      <button class="icon-btn account-btn" onclick="openAccount()" aria-label="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></button>
+      <button class="icon-btn" onclick="showView('wishlist')" aria-label="Wishlist"><svg viewBox="0 0 24 24"><path d="M12 20.5C6 16.5 3 13.3 3 9.6 3 6.8 5.1 5 7.6 5c1.7 0 3.4 1 4.4 2.5C13 6 14.7 5 16.4 5 18.9 5 21 6.8 21 9.6c0 3.7-3 6.9-9 10.9Z"/></svg><span class="count" id="wishCount" hidden>0</span></button>
+      <button class="icon-btn" onclick="openCart()" aria-label="Shopping bag"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12.2a1.8 1.8 0 0 1-1.8 1.8H8A1.8 1.8 0 0 1 6.2 20.2L5 8Z"/><path d="M8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"/></svg><span class="count" id="bagCount" hidden>0</span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ============ HOME ============ -->
+<div class="view active" id="view-home">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Handmade in India · Now in the United Kingdom</p>
+        <h1>Treasures from <em>across India</em>, carried every day.</h1>
+        <p class="lead">Bringing Indian craftsmanship to the United Kingdom — handblock-printed 100% cotton tote bags, each print stamped by hand with carved wooden blocks, so every bag is one of a kind.</p>
+        <div class="hero-ctas">
+          <button class="btn btn-maroon" onclick="goShop('all')">Shop the collection</button>
+          <a class="btn btn-ghost" href="https://wa.me/c/447438883527" target="_blank" rel="noopener">WhatsApp catalogue</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>49</b><span>Catalogue pieces</span></div>
+          <div><b>10</b><span>Collections</span></div>
+          <div><b>100%</b><span>Cotton, handblock printed</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <span class="hero-chip">✿ One of a kind</span>
+        <img class="main-img" src=__IMGS[1] alt="Large tote bag in orange crab handblock print">
+        <img class="small-img" src=__IMGS[2] alt="Large tote bag in pink gingham daisy print">
+        <img class="hero-badge" src=__IMGS[0] alt="Gulabi Marigold logo">
+      </div>
+    </div>
+  </div>
+  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack"></div></div>
+
+  <section class="block" id="collections">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow">Shop by style</p><h2>Five tote styles, <em>endless prints</em></h2></div>
+        <p>From the roomy 16 × 18 inch market tote to the sweet 12 × 12 inch mini — every size is handblock printed on 100% cotton in India.</p>
+      </div>
+      <div class="cat-grid" id="catGrid"></div>
+      <div class="more-collections" id="moreCollections"></div>
+      <p style="color:var(--muted);font-size:14px;margin-top:16px">Pouches, sleeves, organizers and toddler backpacks are in the full WhatsApp catalogue — tap a collection to view it there. More pieces are joining this shop soon.</p>
+    </div>
+  </section>
+
+  <section class="block" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow">Featured from the catalogue</p><h2>Prints we <em>love first</em></h2></div>
+        <button class="link-arrow" onclick="goShop('all')">View all 30 pieces →</button>
+      </div>
+      <div class="p-grid" id="featuredGrid"></div>
+    </div>
+  </section>
+
+  <section style="padding-bottom:72px">
+    <div class="wrap">
+      <div class="split">
+        <img src=__IMGS[3] alt="Quilted laptop tote bag in pink scallop print">
+        <div class="split-copy">
+          <p class="eyebrow" style="color:#f5b04c">The Laptop Tote · 14 × 16 inch · £25</p>
+          <h2>Quilted, zipped, <em>ready for work</em></h2>
+          <p>A quilted everyday tote with laptop space, a bottle holder, a small pocket for phone, keys or cards, striped cotton lining and a zip closure that keeps everything secure — for work, college or weekend errands.</p>
+          <div><button class="btn btn-gold" onclick="goShop('laptop')">Shop laptop totes</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow">New to the shop</p><h2>Fresh from the <em>catalogue</em></h2></div>
+        <button class="link-arrow" onclick="goShop('all')">Browse everything →</button>
+      </div>
+      <div class="p-grid" id="newGrid"></div>
+      <div id="recentWrap" hidden>
+        <div class="sec-head" style="margin-top:64px"><div><p class="eyebrow">Recently viewed</p><h2>Pick up where <em>you left off</em></h2></div></div>
+        <div class="p-grid" id="recentGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-bottom:72px">
+    <div class="wrap">
+      <div class="campaign">
+        <p class="eyebrow" style="color:#ffe9d2">The full range lives on WhatsApp</p>
+        <h2>49 pieces in the catalogue — totes, pouches, sleeves &amp; more</h2>
+        <p>Order any piece directly on WhatsApp, or message us with a question. We're open Monday–Sunday, 9:00 AM – 6:00 PM on +44 7438 883527.</p>
+        <a class="btn btn-gold" href="https://wa.me/c/447438883527" target="_blank" rel="noopener">Open the WhatsApp catalogue</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="story" style="padding-top:0">
+    <div class="wrap story">
+      <img class="logo-big" src=__IMGS[0] alt="Gulabi Marigold — Treasures from across India">
+      <div>
+        <p class="eyebrow">Our story</p>
+        <h2>Bringing Indian craftsmanship to the <em>United Kingdom</em></h2>
+        <p>Gulabi Marigold brings treasures from across India to the UK. Each bag begins as 100% cotton, printed by hand with carved wooden blocks — a craft where no two impressions land exactly alike.</p>
+        <p>Those small variations are the signature of the maker's hand, and they make every Gulabi Marigold piece genuinely one of a kind.</p>
+        <ul class="tick-list">
+          <li>Handblock printed on 100% cotton</li>
+          <li>Stamped by hand using carved wooden blocks</li>
+          <li>Handmade in India, one of a kind</li>
+          <li>Quilted finish with striped piping and handles on selected styles</li>
+        </ul>
+        <button class="btn btn-maroon" onclick="goShop('all')">Explore the collection</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="craft" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow">The craft</p><h2>Printed by hand, <em>block by block</em></h2></div>
+      </div>
+      <div class="craft-grid">
+        <div class="craft"><span class="num">01</span><h3>Carved blocks</h3><p>Each motif starts as a design carved into a wooden block, ready to carry colour to cloth.</p></div>
+        <div class="craft"><span class="num">02</span><h3>Stamped by hand</h3><p>Printers stamp the cotton by hand, aligning each impression by eye across the fabric.</p></div>
+        <div class="craft"><span class="num">03</span><h3>One of a kind</h3><p>Small variations in every print mean no two bags are ever exactly the same.</p></div>
+        <div class="craft"><span class="num">04</span><h3>Made to carry</h3><p>Quilted finishes, inside pockets and sturdy handles, made for everyday use.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow">Kind words</p><h2>From our <em>customers</em></h2></div>
+        <p>Sample placeholders shown for this concept — real customer reviews will appear here.</p>
+      </div>
+      <div class="testi-grid">
+        <div class="testi"><span class="sample-tag">Sample</span><p>“A placeholder for a real customer review about the print quality and everyday use.”</p><footer>Customer name · To be confirmed</footer></div>
+        <div class="testi"><span class="sample-tag">Sample</span><p>“A placeholder for a real customer review about gifting a Gulabi Marigold tote.”</p><footer>Customer name · To be confirmed</footer></div>
+        <div class="testi"><span class="sample-tag">Sample</span><p>“A placeholder for a real customer review about ordering through WhatsApp.”</p><footer>Customer name · To be confirmed</footer></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="eyebrow">From the catalogue</p><h2>The prints, <em>up close</em></h2></div>
+        <a class="link-arrow" href="https://wa.me/c/447438883527" target="_blank" rel="noopener">Full catalogue on WhatsApp →</a>
+      </div>
+      <div class="gallery" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <section style="padding-bottom:80px">
+    <div class="wrap">
+      <div class="newsletter">
+        <p class="eyebrow">The Marigold Letter</p>
+        <h2>New prints, first</h2>
+        <p>Join the list for new collections and prints as they arrive from India. Demo form — nothing is sent or stored in this concept.</p>
+        <form class="news-form" id="newsForm" novalidate>
+          <input type="email" id="newsEmail" placeholder="Your email address" aria-label="Email address">
+          <button class="btn btn-maroon" type="submit">Subscribe</button>
+        </form>
+        <p class="form-msg" id="newsMsg" role="status"></p>
+      </div>
+    </div>
+  </section>
+</div>
+<!-- ============ SHOP ============ -->
+<div class="view" id="view-shop">
+  <div class="shop-head"><div class="wrap">
+    <p class="eyebrow">The catalogue</p>
+    <h1 id="shopTitle">Shop <em>all totes</em></h1>
+    <p id="shopIntro">30 handblock-printed cotton totes from the Gulabi Marigold WhatsApp catalogue. Every print is stamped by hand — when you find yours, it's the only one exactly like it.</p>
+  </div></div>
+  <div class="wrap shop-layout">
+    <aside class="filters" id="filtersPanel">
+      <h3>Refine</h3>
+      <h4>Search prints</h4>
+      <input class="f-search" id="shopSearch" type="search" placeholder="e.g. lemon, floral, crab…" aria-label="Search products">
+      <h4>Collection</h4>
+      <div class="cat-filter" id="catFilter"></div>
+      <h4>Max price</h4>
+      <input type="range" id="priceRange" min="15" max="25" step="1" value="25" aria-label="Maximum price">
+      <div class="price-label"><span>£15</span><span id="priceLabel">Up to £25</span></div>
+      <button class="clear-btn" onclick="clearFilters()">Clear all filters</button>
+    </aside>
+    <div>
+      <div class="shop-toolbar">
+        <button class="btn btn-ghost filter-toggle" style="min-height:44px" onclick="document.getElementById('filtersPanel').classList.toggle('open')">Filters</button>
+        <span class="result-count" id="resultCount"></span>
+        <label style="display:flex;align-items:center;gap:9px;font-size:14px;color:var(--muted)">Sort
+          <select id="sortSelect" aria-label="Sort products">
+            <option value="featured">Featured</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+            <option value="name">Name A–Z</option>
+          </select>
+        </label>
+      </div>
+      <div class="p-grid shop-grid" id="shopGrid"></div>
+      <div class="empty-state" id="shopEmpty" hidden>
+        <h3>No prints match — yet</h3>
+        <p>Try a different search or clear the filters to see the full catalogue.</p>
+        <button class="btn btn-maroon" onclick="clearFilters()">Clear filters</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ PRODUCT ============ -->
+<div class="view" id="view-product"><div class="wrap" id="productWrap"></div></div>
+
+<!-- ============ WISHLIST ============ -->
+<div class="view" id="view-wishlist">
+  <div class="shop-head"><div class="wrap"><p class="eyebrow">Saved prints</p><h1>Your <em>wishlist</em></h1><p>Pieces you've set aside while browsing this concept shop.</p></div></div>
+  <div class="wrap" style="padding:44px 22px 80px">
+    <div class="p-grid" id="wishGrid"></div>
+    <div class="wish-empty" id="wishEmpty">
+      <h2 style="font-size:36px">Nothing saved yet</h2>
+      <p style="color:var(--muted);margin:10px 0 22px">Tap the heart on any print to keep it here.</p>
+      <button class="btn btn-maroon" onclick="goShop('all')">Browse the collection</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ CHECKOUT ============ -->
+<div class="view" id="view-checkout">
+  <div class="shop-head"><div class="wrap"><p class="eyebrow">Checkout</p><h1>Almost <em>yours</em></h1><p>Demo checkout for this concept — nothing is ordered, charged or sent. To buy for real, order on WhatsApp.</p></div></div>
+  <div class="wrap checkout-layout">
+    <form id="checkoutForm" novalidate>
+      <div class="form-card"><h3>Your details</h3>
+        <div class="field-grid">
+          <div class="field"><label for="coName">Full name</label><input id="coName" autocomplete="name"><span class="err-msg">Please enter your name.</span></div>
+          <div class="field"><label for="coEmail">Email</label><input id="coEmail" type="email" autocomplete="email"><span class="err-msg">Please enter a valid email.</span></div>
+          <div class="field"><label for="coPhone">Phone / WhatsApp</label><input id="coPhone" autocomplete="tel"><span class="err-msg">Please enter a phone number.</span></div>
+          <div class="field"><label for="coPostcode">Postcode</label><input id="coPostcode" autocomplete="postal-code"><span class="err-msg">Please enter your postcode.</span></div>
+          <div class="field full"><label for="coAddress">Delivery address</label><input id="coAddress" autocomplete="street-address"><span class="err-msg">Please enter your address.</span></div>
+          <div class="field"><label for="coCity">Town / City</label><input id="coCity"><span class="err-msg">Please enter your town or city.</span></div>
+          <div class="field"><label for="coNotes">Order notes (optional)</label><input id="coNotes" placeholder="Anything we should know?"></div>
+        </div>
+      </div>
+      <div class="form-card"><h3>Delivery</h3>
+        <div class="pay-options">
+          <label class="pay-option on"><input type="radio" name="delivery" value="standard" checked><span><b>Standard delivery</b><br><span style="color:var(--muted);font-size:14px">Delivery options and charges — to be confirmed.</span></span></label>
+          <label class="pay-option"><input type="radio" name="delivery" value="whatsapp"><span><b>Arrange on WhatsApp</b><br><span style="color:var(--muted);font-size:14px">Confirm delivery directly with Gulabi Marigold.</span></span></label>
+        </div>
+      </div>
+      <div class="form-card"><h3>Payment (demo)</h3>
+        <div class="pay-options" id="payOptions">
+          <label class="pay-option on"><input type="radio" name="pay" value="card" checked><span><b>Card</b><br><span style="color:var(--muted);font-size:14px">Demo only — no card details are collected or charged.</span></span></label>
+          <label class="pay-option"><input type="radio" name="pay" value="whatsapp"><span><b>Pay via WhatsApp order</b><br><span style="color:var(--muted);font-size:14px">Place the order in chat with the business.</span></span></label>
+        </div>
+        <div class="demo-note">This is a concept checkout. Submitting shows a demo confirmation only — no order is placed and no payment is taken.</div>
+        <button class="btn btn-maroon" type="submit" style="width:100%">Place demo order</button>
+      </div>
+    </form>
+    <aside class="order-summary">
+      <h3>Order summary</h3>
+      <div id="checkoutItems"></div>
+      <div id="checkoutTotals"></div>
+      <a class="btn btn-wa" style="width:100%;margin-top:16px" href="https://wa.me/c/447438883527" target="_blank" rel="noopener">Order on WhatsApp instead</a>
+    </aside>
+  </div>
+</div>
+
+<!-- ============ CONFIRMATION ============ -->
+<div class="view" id="view-confirm">
+  <div class="wrap"><div class="confirm-box">
+    <div class="confirm-ring">✓</div>
+    <p class="eyebrow">Demo confirmation</p>
+    <h1>Thank you — <em style="color:var(--gold-text)">concept order received</em></h1>
+    <p id="confirmText">This was a demo checkout: nothing was ordered, charged or sent. To buy your tote for real, order through the WhatsApp catalogue.</p>
+    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:10px">
+      <a class="btn btn-wa" href="https://wa.me/c/447438883527" target="_blank" rel="noopener">Order on WhatsApp</a>
+      <button class="btn btn-ghost" onclick="goShop('all')">Continue shopping</button>
+    </div>
+  </div></div>
+</div>
+</main>
+
+<footer class="site" id="contact">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="fbrand"><img src=__IMGS[0] alt="Gulabi Marigold logo"><span style="font-family:'Cormorant Garamond',serif;font-size:28px;color:#fdf1e5">Gulabi <span style="color:#f5b04c">Marigold</span></span></div>
+        <p style="font-size:15px;max-width:320px">Treasures from across India. Bringing Indian craftsmanship to the United Kingdom — handblock-printed 100% cotton, handmade in India.</p>
+      </div>
+      <div><h4>Shop</h4><ul id="footShop"></ul></div>
+      <div><h4>Help</h4><ul>
+        <li><button onclick="openInfo('delivery')">Delivery information</button></li>
+        <li><button onclick="openInfo('returns')">Returns</button></li>
+        <li><button onclick="openInfo('care')">Cotton care</button></li>
+        <li><button onclick="openInfo('privacy')">Privacy</button></li>
+        <li><button onclick="openInfo('terms')">Terms</button></li>
+      </ul></div>
+      <div><h4>Contact</h4><ul>
+        <li><a href="https://wa.me/c/447438883527" target="_blank" rel="noopener">WhatsApp: +44 7438 883527</a></li>
+        <li><a href="https://wa.me/c/447438883527" target="_blank" rel="noopener">WhatsApp catalogue</a></li>
+        <li><span style="padding:6px 0;display:inline-flex;min-height:36px;align-items:center">Open Monday–Sunday<br>9:00 AM – 6:00 PM</span></li>
+        <li><span style="padding:6px 0;display:inline-flex;min-height:36px;align-items:center">Address: To be confirmed</span></li>
+      </ul></div>
+    </div>
+    <div class="foot-bottom"><span>© 2026 Gulabi Marigold</span><span>Treasures from across India</span><span>Concept shop</span></div>
+  </div>
+</footer>
+
+<!-- overlays -->
+<div class="scrim" id="scrim" onclick="closeOverlays()"></div>
+<aside class="drawer" id="cartDrawer" aria-label="Shopping bag">
+  <div class="drawer-head"><h3>Your bag <span id="cartHeadCount" style="color:var(--gold-text)"></span></h3><button class="close-x" style="position:static" onclick="closeOverlays()" aria-label="Close bag">✕</button></div>
+  <div class="drawer-body" id="cartBody"></div>
+  <div class="drawer-foot" id="cartFoot"></div>
+</aside>
+<aside class="mobile-menu" id="mobileMenu" aria-label="Menu">
+  <div class="drawer-head"><h3>Menu</h3><button class="close-x" style="position:static" onclick="closeOverlays()" aria-label="Close menu">✕</button></div>
+  <div class="mm-body" id="mobileMenuBody"></div>
+</aside>
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="modal-card" id="modalCard"></div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<div class="sticky-bar" id="stickyBar" hidden></div>
+<script src="d1.js"></script><script src="d2.js"></script><script src="d3.js"></script><script src="d4.js"></script><script src="d5.js"></script><script src="d6.js"></script><script>
+var COLLECTIONS={
+ large:{label:'Large Tote',size:'16 × 18 inch',price:25,total:14,desc:"Our largest tote, handblock printed on 100% cotton. Each print is stamped by hand using carved wooden blocks, so every bag has small variations that make it one of a kind. Size: 16 x 18 inches. Roomy enough for groceries, books or everyday essentials."},
+ medium:{label:'Medium Tote',size:'14 × 16 inch',price:22,total:6,desc:"A handy medium tote, handblock printed on 100% cotton. Each print is stamped by hand using carved wooden blocks, so every bag has small variations that make it one of a kind. Handmade in India. Size: 14 x 16 inches. Just right for everyday use, with a small inside pocket for your phone, keys or cards."},
+ laptop:{label:'Laptop Tote',size:'14 × 16 inch',price:25,total:3,desc:"A quilted everyday tote, handblock printed on 100% cotton and finished with striped piping and handles. Each print is stamped by hand using carved wooden blocks, so every bag is one of a kind. Handmade in India. Size: 14 x 16 inches. Inside: laptop space, bottle holder, small pocket for your phone, keys or cards, striped cotton lining. Zip closure keeps everything secure, and the quilted finish holds its shape for daily use, whether that's work, college or weekend errands."},
+ small:{label:'Small Tote',size:'12 × 15 inch',price:20,total:5,desc:"A compact everyday tote, handblock printed on 100% cotton. Each print is stamped by hand using carved wooden blocks, so every bag is one of a kind. Handmade in India. Size: 12 x 15 inches. A lightweight size for quick errands, a book and a water bottle, or a lunch box. Inside: a small pocket for your phone, keys or cards."},
+ mini:{label:'Mini Tote',size:'12 × 12 inch',price:15,total:7,desc:"Our smallest and cutest tote, handblock printed on 100% cotton. Each print is stamped by hand using carved wooden blocks, so every bag is one of a kind. Handmade in India. Size: 12 x 12 inches. Perfect for a purse, phone and keys, a little lunch bag, or as a sweet gift bag."}
+};
+var MORE_COLLECTIONS=[
+ {label:'Pouch Set',price:20,total:3,note:'Pack of 3 quilted cotton pouches in graduating sizes.'},
+ {label:'Laptop Sleeve',price:20,total:3,note:'Lightweight padded sleeve, handblock printed.'},
+ {label:'Organizer',price:18,total:3,note:'Compact quilted cotton organizer.'},
+ {label:'Flat Pouch',price:5,total:2,note:'Simple flat cotton pouch for cards, coins and keys.'},
+ {label:'Toddler Backpack',price:23,total:3,note:'Little quilted cotton backpack for toddlers.'}
+];
+var PRODUCTS=[{"id": 1, "cat": "large", "name": "Large Tote Bag \u2014 Pink Gingham Daisy Print", "variant": "Pink Gingham Daisy", "price": 25, "img": __IMGS[2], "pl": "30499437066311825"}, {"id": 2, "cat": "large", "name": "Large Tote Bag \u2014 Blue Floral Print", "variant": "Blue Floral", "price": 25, "img": __IMGS[4], "pl": "29535049139440424"}, {"id": 3, "cat": "large", "name": "Large Tote Bag \u2014 Pink / Mustard Jungle Leopard Print", "variant": "Pink / Mustard Jungle Leopard", "price": 25, "img": __IMGS[5], "pl": "41669947762604378"}, {"id": 4, "cat": "large", "name": "Large Tote Bag \u2014 Orange Crab Print", "variant": "Orange Crab Print", "price": 25, "img": __IMGS[1], "pl": "29773413992251089"}, {"id": 5, "cat": "large", "name": "Large Tote Bag \u2014 Cream Pink Tulips Print", "variant": "Cream Pink Tulips", "price": 25, "img": __IMGS[6], "pl": "29620122364270657"}, {"id": 6, "cat": "large", "name": "Large Tote Bag \u2014 Red Floral Print", "variant": "Red Floral", "price": 25, "img": __IMGS[7], "pl": "29512732428380152"}, {"id": 7, "cat": "large", "name": "Large Tote Bag \u2014 Purple Stripe Lemon Print", "variant": "Purple Stripe Lemon", "price": 25, "img": __IMGS[8], "pl": "29183224811286364"}, {"id": 8, "cat": "large", "name": "Large Tote Bag \u2014 Orange Stripe Lemon Print", "variant": "Orange Stripe Lemon", "price": 25, "img": __IMGS[9], "pl": "29216199028023296"}, {"id": 9, "cat": "large", "name": "Large Tote Bag \u2014 Pink Stripe Lemon Print", "variant": "Pink Stripe Lemon", "price": 25, "img": __IMGS[10], "pl": "29481624311477575"}, {"id": 10, "cat": "large", "name": "Large Tote Bag \u2014 Red Stripe Lemon Print", "variant": "Red Stripe Lemon", "price": 25, "img": __IMGS[11], "pl": "40387728577538919"}, {"id": 11, "cat": "large", "name": "Large Tote Bag \u2014 Pink Gingham Daisy Print", "variant": "Pink Gingham Daisy", "price": 25, "img": __IMGS[12], "pl": "29811417501810017"}, {"id": 12, "cat": "large", "name": "Large Tote Bag \u2014 Blue Tree Print", "variant": "Blue Tree Print", "price": 25, "img": __IMGS[13], "pl": "29525543907087495"}, {"id": 13, "cat": "large", "name": "Large Tote Bag \u2014 Magenta Stripe Lemon Print", "variant": "Magenta Stripe Lemon", "price": 25, "img": __IMGS[14], "pl": "29484211717900807"}, {"id": 14, "cat": "large", "name": "Large Tote Bag \u2014 Tiger Stripe Print", "variant": "Tiger Stripe", "price": 25, "img": __IMGS[15], "pl": "29406636455643259"}, {"id": 15, "cat": "medium", "name": "Medium Tote Bag \u2014 Pink Collage Print", "variant": "Pink Collage", "price": 22, "img": __IMGS[16], "pl": "29315315101459958"}, {"id": 16, "cat": "medium", "name": "Medium Tote Bag \u2014 Pink / Mustard Jungle Print", "variant": "Pink / Mustard Jungle", "price": 22, "img": __IMGS[17], "pl": "40901802002766814"}, {"id": 17, "cat": "medium", "name": "Medium Tote Bag \u2014 Blue Stripe Brown Flower Print", "variant": "Blue Stripe Brown Flower", "price": 22, "img": __IMGS[18], "pl": "29065842523038790"}, {"id": 18, "cat": "medium", "name": "Medium Tote Bag \u2014 Yellow Stripe Red Hearts Print", "variant": "Yellow Stripe Red Hearts", "price": 22, "img": __IMGS[19], "pl": "29651722201090675"}, {"id": 19, "cat": "medium", "name": "Medium Tote Bag \u2014 Blue Stripe Red Hearts Print", "variant": "Blue Stripe Red Hearts", "price": 22, "img": __IMGS[20], "pl": "29878507381755471"}, {"id": 20, "cat": "medium", "name": "Medium Tote Bag \u2014 Pink Gingham Daisy Print", "variant": "Pink Gingham Daisy", "price": 22, "img": __IMGS[21], "pl": "29647949894821547"}, {"id": 21, "cat": "laptop", "name": "Laptop Tote Bag \u2014 Blue Floral Print", "variant": "Blue Floral", "price": 25, "img": __IMGS[22], "pl": "30922525760688325"}, {"id": 22, "cat": "laptop", "name": "Laptop Tote Bag \u2014 Pink Scallop Print", "variant": "Pink Scallop", "price": 25, "img": __IMGS[3], "pl": "28944954781854079"}, {"id": 23, "cat": "laptop", "name": "Laptop Tote Bag \u2014 Pink Collage Print", "variant": "Pink Collage", "price": 25, "img": __IMGS[23], "pl": "40449501374694924"}, {"id": 24, "cat": "small", "name": "Small Tote Bag \u2014 Blue Floral Print", "variant": "Blue Floral", "price": 20, "img": __IMGS[24], "pl": "30088884170703069"}, {"id": 25, "cat": "small", "name": "Small Tote Bag \u2014 Pink Stripe Hearts Print", "variant": "Pink Stripe Hearts", "price": 20, "img": __IMGS[25], "pl": "29632188966445751"}, {"id": 26, "cat": "small", "name": "Small Tote Bag \u2014 Green Stripe Print", "variant": "Green Stripe", "price": 20, "img": __IMGS[26], "pl": "29190195453980749"}, {"id": 27, "cat": "small", "name": "Small Tote Bag \u2014 Green Stripe Red Hearts Print", "variant": "Green Stripe Red Hearts", "price": 20, "img": __IMGS[27], "pl": "29902431492673534"}, {"id": 28, "cat": "small", "name": "Small Tote Bag \u2014 Cream Floral Vine Print", "variant": "Cream Floral Vine", "price": 20, "img": __IMGS[28], "pl": "40997137449877384"}, {"id": 29, "cat": "mini", "name": "Mini Tote \u2014 Yellow Stripe Red Hearts Print", "variant": "Yellow Stripe Red Hearts", "price": 15, "img": __IMGS[29], "pl": "40781715774775563"}, {"id": 30, "cat": "mini", "name": "Mini Tote \u2014 Pink Quilted White Hearts Print", "variant": "Pink Quilted White Hearts", "price": 15, "img": __IMGS[30], "pl": "29594218033505429"}];
+var WA_CATALOG='https://wa.me/c/447438883527';
+var state={cart:{},wishlist:{},recent:[],filterCat:'all',search:'',maxPrice:25,sort:'featured',current:null,qty:1};
+function $(id){return document.getElementById(id)}
+function money(n){return '£'+n.toFixed(2).replace(/\.00$/,'')}
+function prod(id){for(var i=0;i<PRODUCTS.length;i++)if(PRODUCTS[i].id===id)return PRODUCTS[i];return null}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function toast(msg){var t=$('toast');t.textContent=msg;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(function(){t.classList.remove('on')},2600)}
+function showView(name){
+  var views=document.querySelectorAll('.view');
+  for(var i=0;i<views.length;i++)views[i].classList.remove('active');
+  $('view-'+name).classList.add('active');
+  document.body.classList.toggle('has-sticky',name==='product');
+  $('stickyBar').hidden=name!=='product';
+  if(name==='wishlist')renderWishlist();
+  if(name==='checkout')renderCheckout();
+  window.scrollTo({top:0,behavior:'smooth'});
+  closeOverlays();
+}
+function cardHTML(p){
+  var c=COLLECTIONS[p.cat], wished=state.wishlist[p.id]?' on':'';
+  return '<article class="p-card">'
+  +'<div class="p-media" onclick="openProduct('+p.id+')"><img src="'+p.img+'" alt="'+esc(p.name)+'" loading="eager">'
+  +'<span class="p-badge">'+c.size+'</span>'
+  +'<button class="wish-btn'+wished+'" aria-label="Save to wishlist" onclick="event.stopPropagation();toggleWish('+p.id+',this)"><svg viewBox="0 0 24 24"><path d="M12 20.5C6 16.5 3 13.3 3 9.6 3 6.8 5.1 5 7.6 5c1.7 0 3.4 1 4.4 2.5C13 6 14.7 5 16.4 5 18.9 5 21 6.8 21 9.6c0 3.7-3 6.9-9 10.9Z"/></svg></button></div>'
+  +'<div class="p-body"><span class="p-cat">'+c.label+' · '+c.size+'</span>'
+  +'<button class="p-name" onclick="openProduct('+p.id+')">'+esc(p.name)+'</button>'
+  +'<div class="p-row"><span class="p-price">'+money(p.price)+'</span><span class="avail"><i></i>In catalogue</span></div>'
+  +'<button class="add-btn" onclick="addToCart('+p.id+',1,this)">Add to bag</button>'
+  +'</div></article>';
+}
+function renderGrid(el,ids){el.innerHTML=ids.map(function(id){return cardHTML(prod(id))}).join('')}
+/* ---- home build ---- */
+function buildHome(){
+  var words=['Handblock printed','100% cotton','Handmade in India','One of a kind','Carved wooden blocks','Treasures from across India'];
+  var track='';for(var r=0;r<2;r++)words.concat(words).forEach(function(w){track+='<span>✿ '+w+'</span>'});
+  $('marqueeTrack').innerHTML=track;
+  var catImgs={large:4,medium:18,laptop:22,small:24,mini:30};
+  $('catGrid').innerHTML=Object.keys(COLLECTIONS).map(function(k){
+    var c=COLLECTIONS[k],p=prod(catImgs[k]);
+    return '<button class="cat-card" onclick="goShop(\''+k+'\')"><img src="'+p.img+'" alt="'+c.label+' tote bag" loading="eager">'
+    +'<span class="cat-label"><b>'+c.label+'</b><span>'+c.size+' · '+money(c.price)+' · '+c.total+' prints</span></span></button>';
+  }).join('');
+  $('moreCollections').innerHTML=MORE_COLLECTIONS.map(function(m){
+    return '<a class="more-card" href="'+WA_CATALOG+'" target="_blank" rel="noopener"><b>'+m.label+'</b>'
+    +'<span class="price">'+money(m.price)+'</span> <span style="color:var(--muted);font-size:13px">· '+m.total+' in catalogue</span>'
+    +'<p>'+m.note+'</p><span class="cta">View on WhatsApp →</span></a>';
+  }).join('');
+  renderGrid($('featuredGrid'),[4,1,21,6]);
+  renderGrid($('newGrid'),[29,30,12,14]);
+  $('galleryGrid').innerHTML=[7,16,25,3,19,28].map(function(id){
+    var p=prod(id);
+    return '<button onclick="openProduct('+id+')" aria-label="View '+esc(p.name)+'"><img src="'+p.img+'" alt="'+esc(p.name)+'" loading="eager"></button>';
+  }).join('');
+  var dd='<button onclick="goShop(\'all\')"><span>All totes</span><small>30 pieces</small></button>';
+  Object.keys(COLLECTIONS).forEach(function(k){var c=COLLECTIONS[k];dd+='<button onclick="goShop(\''+k+'\')"><span>'+c.label+' · '+c.size+'</span><small>'+money(c.price)+'</small></button>'});
+  dd+='<button onclick="window.open(\''+WA_CATALOG+'\',\'_blank\')"><span>Pouches &amp; more</span><small>WhatsApp</small></button>';
+  $('shopDropdown').innerHTML=dd;
+  $('footShop').innerHTML='<li><button onclick="goShop(\'all\')">All totes</button></li>'+Object.keys(COLLECTIONS).map(function(k){
+    return '<li><button onclick="goShop(\''+k+'\')">'+COLLECTIONS[k].label+' '+COLLECTIONS[k].size+'</button></li>';
+  }).join('')+'<li><a href="'+WA_CATALOG+'" target="_blank" rel="noopener">Full WhatsApp catalogue</a></li>';
+  var mm='<button onclick="showView(\'home\')">Home</button><button onclick="goShop(\'all\')">Shop all totes <span>→</span></button><div class="mm-sub">'
+    +Object.keys(COLLECTIONS).map(function(k){var c=COLLECTIONS[k];return '<button onclick="goShop(\''+k+'\')">'+c.label+' · '+c.size+' · '+money(c.price)+'</button>'}).join('')
+    +'<button onclick="window.open(\''+WA_CATALOG+'\',\'_blank\')">Pouches, sleeves &amp; more (WhatsApp)</button></div>'
+    +'<button onclick="showView(\'wishlist\')">Wishlist</button><button onclick="closeOverlays();openAccount()">Account</button>'
+    +'<button onclick="openCart()">Shopping bag</button>'
+    +'<a href="'+WA_CATALOG+'" target="_blank" rel="noopener">WhatsApp catalogue</a>';
+  $('mobileMenuBody').innerHTML=mm;
+  buildCatFilter();
+}
+/* ---- shop ---- */
+function buildCatFilter(){
+  var counts={all:PRODUCTS.length};
+  PRODUCTS.forEach(function(p){counts[p.cat]=(counts[p.cat]||0)+1});
+  var html='<button data-cat="all" onclick="setCat(\'all\')"><span>All totes</span><small>'+counts.all+'</small></button>';
+  Object.keys(COLLECTIONS).forEach(function(k){
+    html+='<button data-cat="'+k+'" onclick="setCat(\''+k+'\')"><span>'+COLLECTIONS[k].label+' '+COLLECTIONS[k].size+'</span><small>'+counts[k]+'</small></button>';
+  });
+  $('catFilter').innerHTML=html;
+}
+function goShop(cat){state.filterCat=cat;showView('shop');renderShop()}
+function setCat(cat){state.filterCat=cat;renderShop()}
+function clearFilters(){state.filterCat='all';state.search='';state.maxPrice=25;state.sort='featured';$('shopSearch').value='';$('priceRange').value=25;$('sortSelect').value='featured';renderShop()}
+function renderShop(){
+  var btns=$('catFilter').querySelectorAll('button');
+  btns.forEach(function(b){b.classList.toggle('on',b.dataset.cat===state.filterCat)});
+  $('priceLabel').textContent='Up to '+money(state.maxPrice);
+  if(state.filterCat==='all'){$('shopTitle').innerHTML='Shop <em>all totes</em>'}
+  else{var c=COLLECTIONS[state.filterCat];$('shopTitle').innerHTML=c.label+' <em>'+c.size+'</em>'}
+  var list=PRODUCTS.filter(function(p){
+    if(state.filterCat!=='all'&&p.cat!==state.filterCat)return false;
+    if(p.price>state.maxPrice)return false;
+    if(state.search&&p.name.toLowerCase().indexOf(state.search.toLowerCase())===-1)return false;
+    return true;
+  });
+  if(state.sort==='price-asc')list.sort(function(a,b){return a.price-b.price||a.id-b.id});
+  if(state.sort==='price-desc')list.sort(function(a,b){return b.price-a.price||a.id-b.id});
+  if(state.sort==='name')list.sort(function(a,b){return a.name.localeCompare(b.name)});
+  $('shopGrid').innerHTML=list.map(cardHTML).join('');
+  $('shopEmpty').hidden=list.length>0;
+  $('resultCount').textContent=list.length+(list.length===1?' piece':' pieces');
+}
+/* ---- product ---- */
+function openProduct(id){
+  var p=prod(id);state.current=id;state.qty=1;
+  state.recent=[id].concat(state.recent.filter(function(x){return x!==id})).slice(0,8);
+  renderRecent();
+  var c=COLLECTIONS[p.cat];
+  var siblings=PRODUCTS.filter(function(x){return x.cat===p.cat});
+  var related=PRODUCTS.filter(function(x){return x.cat!==p.cat}).slice(0,4);
+  var wished=state.wishlist[p.id]?' on':'';
+  $('productWrap').innerHTML=
+  '<nav class="crumbs"><button onclick="showView(\'home\')">Home</button><span>/</span><button onclick="goShop(\''+p.cat+'\')">'+c.label+'</button><span>/</span><span>'+esc(p.variant)+'</span></nav>'
+  +'<div class="product-layout"><div>'
+  +'<div class="gallery-main" id="galleryMain" onclick="this.classList.toggle(\'zoom\')"><img id="galleryImg" src="'+p.img+'" alt="'+esc(p.name)+'" loading="eager"><span class="zoom-hint">Tap to zoom</span></div>'
+  +'<div class="thumbs">'
+  +'<button class="on" onclick="setGallery(this,\''+p.img+'\',\'center\')"><img src="'+p.img+'" alt="Full view" loading="eager"></button>'
+  +'<button onclick="setGallery(this,\''+p.img+'\',\'top\')"><img src="'+p.img+'" alt="Print detail" loading="eager" style="object-position:top;transform:scale(1.6)"></button>'
+  +'<button onclick="setGallery(this,\''+p.img+'\',\'bottom\')"><img src="'+p.img+'" alt="Base detail" loading="eager" style="object-position:bottom;transform:scale(1.6)"></button>'
+  +'</div></div>'
+  +'<div class="pd-info"><p class="eyebrow">'+c.label+' · '+c.size+'</p>'
+  +'<h1>'+esc(p.name)+'</h1>'
+  +'<div class="pd-price">'+money(p.price)+' <span>GBP</span></div>'
+  +'<p class="avail" style="margin-top:6px"><i></i> In catalogue · Handmade in India</p>'
+  +'<p class="pd-desc">'+esc(c.desc)+'</p>'
+  +'<p class="pd-label">Print — '+esc(p.variant)+'</p>'
+  +'<div class="print-swatches">'+siblings.map(function(s){
+      return '<button class="'+(s.id===p.id?'on':'')+'" title="'+esc(s.variant)+'" aria-label="Print '+esc(s.variant)+'" onclick="openProduct('+s.id+')"><img src="'+s.img+'" alt="'+esc(s.variant)+'" loading="eager"></button>';
+    }).join('')+'</div>'
+  +'<p class="pd-label">Size</p><div class="size-pills">'
+  +Object.keys(COLLECTIONS).map(function(k){var cc=COLLECTIONS[k];return '<button class="'+(k===p.cat?'on':'')+'" onclick="goShop(\''+k+'\')">'+cc.label.replace(' Tote','')+' '+cc.size+' · '+money(cc.price)+'</button>'}).join('')
+  +'</div>'
+  +'<div class="qty-row"><div class="qty"><button onclick="changeQty(-1)" aria-label="Decrease quantity">−</button><span id="qtyVal">1</span><button onclick="changeQty(1)" aria-label="Increase quantity">+</button></div>'
+  +'<button class="btn btn-ghost" style="flex:1" onclick="toggleWish('+p.id+',null)">♡ Save to wishlist</button></div>'
+  +'<div class="pd-actions">'
+  +'<button class="btn btn-maroon" onclick="addToCart('+p.id+',state.qty,this)">Add to bag</button>'
+  +'<button class="btn btn-gold" onclick="buyNow('+p.id+')">Buy now</button>'
+  +'<a class="btn btn-wa full" href="https://wa.me/p/'+p.pl+'/447438883527" target="_blank" rel="noopener">Order this piece on WhatsApp</a>'
+  +'</div>'
+  +'<div class="info-box">'
+  +'<span><b>Delivery:</b> To be confirmed — message us on WhatsApp for current delivery options.</span>'
+  +'<span><b>Questions?</b> WhatsApp +44 7438 883527, Monday–Sunday 9:00 AM – 6:00 PM.</span>'
+  +'<span><b>Please note:</b> each print is stamped by hand, so small variations make your bag one of a kind.</span>'
+  +'</div>'
+  +'<p class="pd-label">Specifications</p>'
+  +'<table class="spec-table">'
+  +'<tr><td>Size</td><td>'+c.size+'</td></tr>'
+  +'<tr><td>Material</td><td>100% cotton, handblock printed</td></tr>'
+  +'<tr><td>Print</td><td>'+esc(p.variant)+' (descriptive label from catalogue photo)</td></tr>'
+  +'<tr><td>Made in</td><td>India</td></tr>'
+  +'<tr><td>Availability</td><td>Listed in the WhatsApp catalogue</td></tr>'
+  +'</table>'
+  +'<p class="pd-label">Customer reviews</p>'
+  +'<div class="testi" style="padding:22px"><span class="sample-tag">Sample</span><p style="font-size:19px">“Placeholder for a real review of this print.”</p><footer>Customer name · To be confirmed</footer></div>'
+  +'</div></div>'
+  +'<section style="padding-bottom:70px"><div class="sec-head"><div><p class="eyebrow">You may also like</p><h2>More <em>treasures</em></h2></div></div>'
+  +'<div class="p-grid">'+related.map(cardHTML).join('')+'</div></section>';
+  $('stickyBar').innerHTML='<span class="sb-price">'+money(p.price)+'</span><button class="btn btn-maroon" onclick="addToCart('+p.id+',state.qty,this)">Add to bag</button><a class="btn btn-wa" href="https://wa.me/p/'+p.pl+'/447438883527" target="_blank" rel="noopener">WhatsApp</a>';
+  showView('product');
+}
+function setGallery(btn,src,pos){
+  var img=$('galleryImg');img.src=src;img.style.objectPosition=pos;
+  $('galleryMain').classList.toggle('zoom',pos!=='center');
+  btn.parentNode.querySelectorAll('button').forEach(function(b){b.classList.remove('on')});
+  btn.classList.add('on');
+}
+function changeQty(d){state.qty=Math.max(1,Math.min(20,state.qty+d));$('qtyVal').textContent=state.qty}
+function renderRecent(){
+  var ids=state.recent.slice(0,4);
+  $('recentWrap').hidden=ids.length===0;
+  if(ids.length)renderGrid($('recentGrid'),ids);
+}
+/* ---- wishlist ---- */
+function toggleWish(id,btn){
+  if(state.wishlist[id]){delete state.wishlist[id];toast('Removed from wishlist')}
+  else{state.wishlist[id]=true;toast('Saved to your wishlist ♡')}
+  updateCounts();
+  if(btn)btn.classList.toggle('on',!!state.wishlist[id]);
+  if($('view-wishlist').classList.contains('active'))renderWishlist();
+}
+function renderWishlist(){
+  var ids=Object.keys(state.wishlist).map(Number);
+  $('wishGrid').innerHTML=ids.map(function(id){return cardHTML(prod(id))}).join('');
+  $('wishEmpty').hidden=ids.length>0;
+}
+/* ---- cart ---- */
+function cartCount(){return Object.values(state.cart).reduce(function(a,b){return a+b},0)}
+function cartTotal(){return Object.keys(state.cart).reduce(function(s,id){return s+prod(+id).price*state.cart[id]},0)}
+function updateCounts(){
+  var bc=$('bagCount'),wc=$('wishCount');
+  bc.textContent=cartCount();bc.hidden=cartCount()===0;
+  wc.textContent=Object.keys(state.wishlist).length;wc.hidden=Object.keys(state.wishlist).length===0;
+}
+function addToCart(id,qty,btn){
+  state.cart[id]=(state.cart[id]||0)+qty;
+  updateCounts();renderCart();
+  var bc=$('bagCount');bc.classList.remove('bump');void bc.offsetWidth;bc.classList.add('bump');
+  if(btn&&btn.classList.contains('add-btn')){var old=btn.textContent;btn.textContent='Added ✓';btn.classList.add('added');setTimeout(function(){btn.textContent=old;btn.classList.remove('added')},1600)}
+  toast(prod(id).name+' added to your bag');
+}
+function buyNow(id){state.cart[id]=(state.cart[id]||0)+state.qty;updateCounts();renderCart();showView('checkout')}
+function setQty(id,q){if(q<=0)delete state.cart[id];else state.cart[id]=q;updateCounts();renderCart();if($('view-checkout').classList.contains('active'))renderCheckout()}
+function renderCart(){
+  var ids=Object.keys(state.cart).map(Number);
+  $('cartHeadCount').textContent=ids.length?'('+cartCount()+')':'';
+  if(!ids.length){
+    $('cartBody').innerHTML='<div style="text-align:center;padding:50px 10px"><h3 style="font-size:28px">Your bag is empty</h3><p style="color:var(--muted);margin:10px 0 22px">Beautiful prints are waiting.</p><button class="btn btn-maroon" onclick="closeOverlays();goShop(\'all\')">Start shopping</button></div>';
+    $('cartFoot').innerHTML='';return;
+  }
+  $('cartBody').innerHTML=ids.map(function(id){
+    var p=prod(id),q=state.cart[id];
+    return '<div class="cart-item"><img src="'+p.img+'" alt="'+esc(p.name)+'" loading="eager"><div style="flex:1">'
+    +'<h4>'+esc(p.name)+'</h4><p class="meta">'+COLLECTIONS[p.cat].label+' · '+COLLECTIONS[p.cat].size+'</p>'
+    +'<div class="line"><span class="mini-qty"><button onclick="setQty('+id+','+(q-1)+')" aria-label="Decrease">−</button><span>'+q+'</span><button onclick="setQty('+id+','+(q+1)+')" aria-label="Increase">+</button></span>'
+    +'<b>'+money(p.price*q)+'</b></div>'
+    +'<button class="remove-btn" onclick="setQty('+id+',0)">Remove</button></div></div>';
+  }).join('');
+  $('cartFoot').innerHTML='<div class="summary-row"><span>Subtotal</span><span>'+money(cartTotal())+'</span></div>'
+  +'<div class="summary-row"><span>Delivery</span><span>To be confirmed</span></div>'
+  +'<div class="summary-row total"><span>Total</span><span>'+money(cartTotal())+'</span></div>'
+  +'<div class="demo-note">Demo bag — checkout here places no real order. Order for real on WhatsApp.</div>'
+  +'<button class="btn btn-maroon" style="width:100%" onclick="closeOverlays();showView(\'checkout\')">Checkout</button>'
+  +'<a class="btn btn-wa" style="width:100%;margin-top:10px" href="'+WA_CATALOG+'" target="_blank" rel="noopener">Order on WhatsApp</a>';
+}
+function openCart(){renderCart();$('cartDrawer').classList.add('on');$('scrim').classList.add('on')}
+function closeOverlays(){
+  $('cartDrawer').classList.remove('on');$('mobileMenu').classList.remove('on');
+  $('modal').classList.remove('on');$('scrim').classList.remove('on');
+}
+$('burgerBtn').addEventListener('click',function(){$('mobileMenu').classList.add('on');$('scrim').classList.add('on')});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeOverlays()});
+/* ---- search / account / info modal ---- */
+function openModal(html){$('modalCard').innerHTML='<button class="close-x" onclick="closeOverlays()" aria-label="Close">✕</button>'+html;$('modal').classList.add('on');$('scrim').classList.add('on')}
+function openSearch(){
+  openModal('<h3>Search prints</h3><p>Search 30 catalogue totes by print, colour or size.</p>'
+  +'<input class="big-search" id="globalSearch" type="search" placeholder="e.g. lemon, hearts, floral…" aria-label="Search products">'
+  +'<div class="search-results" id="searchResults"></div>');
+  var input=$('globalSearch');input.focus();
+  function run(){
+    var q=input.value.trim().toLowerCase();
+    var list=q?PRODUCTS.filter(function(p){return p.name.toLowerCase().indexOf(q)>-1||COLLECTIONS[p.cat].label.toLowerCase().indexOf(q)>-1}):PRODUCTS.slice(0,6);
+    $('searchResults').innerHTML=(q&&!list.length?'<p style="padding:14px;color:var(--muted)">No prints match “'+esc(q)+'”. Try “lemon” or “floral”.</p>':'')
+    +list.slice(0,10).map(function(p){
+      return '<button onclick="closeOverlays();openProduct('+p.id+')"><img src="'+p.img+'" alt="" loading="eager"><span><b>'+esc(p.name)+'</b><span>'+COLLECTIONS[p.cat].size+' · '+money(p.price)+'</span></span></button>';
+    }).join('');
+  }
+  input.addEventListener('input',run);run();
+}
+function openAccount(){
+  openModal('<h3>Your account</h3><p>Accounts are part of the full shop experience. In this concept, ordering happens on WhatsApp — no sign-in needed.</p>'
+  +'<div class="demo-note">Demo only: no account is created and nothing is stored.</div>'
+  +'<form id="accountForm" novalidate><div class="field" style="margin-bottom:14px"><label for="accEmail">Email</label><input id="accEmail" type="email" placeholder="you@example.co.uk"><span class="err-msg">Please enter a valid email.</span></div>'
+  +'<button class="btn btn-maroon" type="submit" style="width:100%">Continue (demo)</button></form>'
+  +'<p class="form-msg" id="accMsg" role="status"></p>');
+  $('accountForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=$('accEmail').value.trim();
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){$('accMsg').textContent='Please enter a valid email address.';$('accMsg').className='form-msg err';return}
+    $('accMsg').textContent='Demo only — no account was created and nothing was sent.';$('accMsg').className='form-msg ok';
+  });
+}
+var INFO={
+ delivery:['Delivery information','Delivery options, charges and timescales are to be confirmed by Gulabi Marigold. For current delivery information, message us on WhatsApp at +44 7438 883527 (Monday–Sunday, 9:00 AM – 6:00 PM).'],
+ returns:['Returns','Returns policy to be confirmed. Because each piece is handblock printed and one of a kind, please message us on WhatsApp before ordering if you have any questions about a print.'],
+ care:['Cotton care','Your tote is 100% cotton, handblock printed. Care guidance to be confirmed by Gulabi Marigold — as a general rule for hand-printed cotton, gentle washing helps keep prints vivid.'],
+ privacy:['Privacy','Concept shop: this demo collects and stores nothing. Newsletter, account and checkout forms here are demonstrations only — nothing is sent or saved.'],
+ terms:['Terms','Concept shop terms to be confirmed. Prices shown are as listed in the Gulabi Marigold WhatsApp catalogue on 17 December 2026; please confirm current prices when ordering on WhatsApp.']
+};
+function openInfo(key){var i=INFO[key];openModal('<h3>'+i[0]+'</h3><p>'+i[1]+'</p><a class="btn btn-wa" style="margin-top:20px" href="'+WA_CATALOG+'" target="_blank" rel="noopener">Message on WhatsApp</a>')}
+/* ---- checkout ---- */
+function renderCheckout(){
+  var ids=Object.keys(state.cart).map(Number);
+  if(!ids.length){
+    $('checkoutItems').innerHTML='<p style="color:var(--muted)">Your bag is empty.</p><button class="btn btn-maroon" style="margin-top:14px" onclick="goShop(\'all\')">Browse the collection</button>';
+    $('checkoutTotals').innerHTML='';return;
+  }
+  $('checkoutItems').innerHTML=ids.map(function(id){
+    var p=prod(id);
+    return '<div class="cart-item"><img src="'+p.img+'" alt="'+esc(p.name)+'" loading="eager"><div style="flex:1"><h4>'+esc(p.name)+'</h4><p class="meta">Qty '+state.cart[id]+' · '+COLLECTIONS[p.cat].size+'</p><div class="line"><span></span><b>'+money(p.price*state.cart[id])+'</b></div></div></div>';
+  }).join('');
+  $('checkoutTotals').innerHTML='<div class="summary-row"><span>Subtotal</span><span>'+money(cartTotal())+'</span></div>'
+  +'<div class="summary-row"><span>Delivery</span><span>To be confirmed</span></div>'
+  +'<div class="summary-row total"><span>Total</span><span>'+money(cartTotal())+'</span></div>';
+}
+$('checkoutForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  if(!Object.keys(state.cart).length){toast('Your bag is empty — add a print first');return}
+  var checks=[
+    ['coName',function(v){return v.length>1}],
+    ['coEmail',function(v){return /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)}],
+    ['coPhone',function(v){return v.replace(/\D/g,'').length>=7}],
+    ['coPostcode',function(v){return v.length>=3}],
+    ['coAddress',function(v){return v.length>4}],
+    ['coCity',function(v){return v.length>1}]
+  ];
+  var firstBad=null;
+  checks.forEach(function(c){
+    var input=$(c[0]),ok=c[1](input.value.trim());
+    input.closest('.field').classList.toggle('invalid',!ok);
+    if(!ok&&!firstBad)firstBad=input;
+  });
+  if(firstBad){firstBad.focus();toast('Please complete the highlighted fields');return}
+  var name=$('coName').value.trim().split(' ')[0];
+  var ref='GM-DEMO-'+Math.floor(1000+Math.random()*9000);
+  $('confirmText').textContent='Thank you, '+name+'. Demo reference '+ref+' · Total shown '+money(cartTotal())+'. This was a demo checkout: nothing was ordered, charged or sent. To buy for real, order through the WhatsApp catalogue.';
+  state.cart={};updateCounts();renderCart();
+  showView('confirm');
+});
+document.querySelectorAll('input[name=pay],input[name=delivery]').forEach(function(r){
+  r.addEventListener('change',function(){
+    document.querySelectorAll('input[name='+r.name+']').forEach(function(x){x.closest('.pay-option').classList.toggle('on',x.checked)});
+  });
+});
+/* ---- filters wiring ---- */
+$('shopSearch').addEventListener('input',function(){state.search=this.value;renderShop()});
+$('priceRange').addEventListener('input',function(){state.maxPrice=+this.value;renderShop()});
+$('sortSelect').addEventListener('change',function(){state.sort=this.value;renderShop()});
+$('newsForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var v=$('newsEmail').value.trim(),msg=$('newsMsg');
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){msg.textContent='Please enter a valid email address.';msg.className='form-msg err';return}
+  msg.textContent='Thank you — demo only, nothing was sent or stored. Find us on WhatsApp for new prints.';msg.className='form-msg ok';
+  $('newsEmail').value='';
+});
+buildHome();renderShop();updateCounts();renderCart();
+</script>
+<script>(function(){function s(){document.querySelectorAll("img").forEach(function(im){var k=im.getAttribute("data-gmimg");var src=im.getAttribute("src")||"";var m=src.match(/^__IMGS\[(\d+)\]$/);if(m)k=m[1];if(k!==null&&k!==undefined&&window.__IMGS&&__IMGS[k]&&im.src!==__IMGS[k]){im.src=__IMGS[k];im.removeAttribute("data-gmimg");}});}s();document.addEventListener("DOMContentLoaded",s);new MutationObserver(s).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:["src"]});setInterval(s,800);})();</script></body>
+</html>
